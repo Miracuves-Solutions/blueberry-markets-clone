@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxblueberrymarket.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/blueberry-markets-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/blueberry-markets-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/blueberry-markets-clone/#included)
 
 **MXBlueberrymarket** is a production-ready, white-label Blueberry Markets clone: a complete trading & betting platform with live markets, order book, KYC/AML, and admin controls — delivered with **100% source code ownership** in **6 working days**.
 
@@ -80,10 +80,10 @@ Custom trading/betting platforms run $200k–$1.5M and 8–18 months. A proven w
 ## 📚 Resources
 
 - � [Blueberry Markets Clone — Full Solution Page](https://miracuves.com/blueberry-markets-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Trading/Betting Platform Cost in 2026?](https://miracuves.com/blueberry-markets-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Blueberry Markets Clone Script in 2026](https://miracuves.com/blueberry-markets-clone/blog/) features, pricing & launch guide
-- � [Pricing/Matching Engine Architecture](https://miracuves.com/blueberry-markets-clone/blog/) latency, fairness, risk controls
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/blueberry-markets-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Trading/Betting Platform Cost in 2026?](https://miracuves.com/blueberry-markets-clone#features) pricing breakdown & what's included
+- 📝 [Best Blueberry Markets Clone Script in 2026](https://miracuves.com/blueberry-markets-clone#features) features, pricing & launch guide
+- � [Pricing/Matching Engine Architecture](https://miracuves.com/blueberry-markets-clone#features) latency, fairness, risk controls
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/blueberry-markets-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
